@@ -1,7 +1,7 @@
 #include <iostream>
 #include <fstream>
 #include <string>
-
+#include <tick.h>
 using namespace std;
 
 void showBoughtTickets(string fileName, string login) {
